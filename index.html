@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Family session — selection</title>
+<meta name="claude:search" content="Private proofing gallery for a family photo session in Paris by the Viscap studio, opened with an access code. A full-screen opening photo, then an editorial gallery where every photo has a number; open it full size, mark favourites and send the list to the photographer. Ivory and midnight-blue luxury gallery look.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#faf8f4;--ink:#1b1a18;--mute:#8a847a;--line:#e4dfd6;--acc:#1f2d5c;--card:#efebe4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
+.cr{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:400;letter-spacing:.28em;text-transform:uppercase;font-size:13px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.gate{position:fixed;inset:0;z-index:50;background:var(--bg);display:grid;place-items:center;padding:24px;text-align:center}
+.gate.off{display:none}
+.gate form{width:min(420px,100%)}
+.gate .logo{font-size:26px}
+.gate h2{font-weight:300;font-size:clamp(34px,6vw,48px);line-height:1.05;margin:28px 0 6px;text-transform:uppercase;letter-spacing:.08em}
+.gate .sc{font:400 clamp(38px,6vw,54px)/1 "Pinyon Script",cursive;color:var(--acc)}
+.gate p{color:var(--mute);font-style:italic;font-size:19px;margin:18px 0 26px}
+.gate input{width:100%;min-height:52px;border:0;border-bottom:1px solid var(--ink);background:none;color:var(--ink);font:400 20px "Barlow Condensed",sans-serif;letter-spacing:.3em;text-align:center;text-transform:uppercase;outline:none}
+.gate input:focus{border-color:var(--acc)}
+.gate button{margin-top:26px;width:100%}
+.gate .err{color:#a3332b;font:400 15px "Barlow Condensed",sans-serif;letter-spacing:.1em;min-height:22px;margin-top:12px}
+</style>
+<div class="gate" id="gate">
+  <form id="gf" autocomplete="off">
+    <div class="logo">viscap</div>
+    <h2>Private gallery</h2>
+    <div class="sc">Family session</div>
+    <p>Please enter the access code you were given.</p>
+    <input id="gcode" type="password" inputmode="text" autocapitalize="characters" aria-label="Access code" placeholder="Access code">
+    <button class="btn p" type="submit">Enter</button>
+    <div class="err" id="gerr" role="alert"></div>
+  </form>
+</div>
+
+<style>
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;display:grid;place-items:center;text-align:center}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;transform:scale(1.06);animation:z 14s ease-out forwards}
+@keyframes z{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.55) 0%,rgba(10,10,11,.15) 38%,rgba(10,10,11,.25) 70%,rgba(250,248,244,0) 88%,#faf8f4 100%)}
+.hc{position:relative;z-index:1;padding:0 20px;color:#f6f1e8;animation:f 1.6s .3s both}
+@keyframes f{from{opacity:0;transform:translateY(14px)}}
+.logo{font:600 22px/1 Montserrat,sans-serif;letter-spacing:.01em}
+.hc h1{font-weight:300;font-size:clamp(44px,9vw,112px);line-height:1;margin:26px 0 0;text-transform:uppercase;letter-spacing:.08em}
+.hc .sc{display:block;font:400 clamp(46px,8vw,96px)/1 "Pinyon Script",cursive;letter-spacing:0;text-transform:none;margin-top:-.08em}
+.hc .cr{margin-top:22px;opacity:.85}
+.down{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:1;color:#f6f1e8;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:10px}
+.down i{width:1px;height:42px;background:linear-gradient(#f6f1e8,transparent);animation:d 2.4s infinite}
+@keyframes d{50%{transform:scaleY(.4);transform-origin:top}}
+</style>
+<section class="hero">
+  <img id="heroImg" alt="Family portrait in a Parisian courtyard">
+  <div class="hc">
+    <div class="logo">viscap</div>
+    <h1>Family<span class="sc">Session</span></h1>
+    <div class="cr">Paris · December 2026</div>
+  </div>
+  <a class="down cr" href="#intro">Discover<i></i></a>
+</section>
+
+<style>
+.intro{max-width:760px;margin:auto;padding:clamp(70px,12vw,140px) 22px clamp(50px,8vw,90px);text-align:center}
+.intro p{font:300 italic clamp(22px,3vw,30px)/1.45 "Cormorant Garamond",serif;margin:0}
+.rule{width:56px;height:1px;background:var(--mute);margin:40px auto}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;text-align:center}
+.steps b{display:block;font:300 44px/1 "Cormorant Garamond",serif;color:var(--ink);margin-bottom:10px}
+.steps span{color:var(--mute);font-size:17px;line-height:1.4}
+@media(max-width:600px){.steps{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="intro" id="intro">
+  <div class="cr" style="color:var(--mute);margin-bottom:28px">Your private gallery</div>
+  <p>Here is your complete session. Take your time to browse every image, then choose the ones you would like to see refined in retouching.</p>
+  <div class="rule"></div>
+  <div class="steps">
+    <div><b>I</b><span>Tap a photo to view it full size</span></div>
+    <div><b>II</b><span>Add your favourites with ♡</span></div>
+    <div><b>III</b><span>Send me your selection in one tap</span></div>
+  </div>
+</section>
+
+<style>
+.tabs{display:flex;justify-content:center;gap:34px;padding:0 16px 46px}
+.tabs button{background:none;border:0;border-bottom:1px solid transparent;padding:10px 2px;min-height:44px;color:var(--mute)}
+.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.grid{max-width:1360px;margin:0 auto;padding:0 clamp(14px,4vw,48px) 170px;columns:2 420px;column-gap:clamp(20px,4vw,56px)}
+.ph{break-inside:avoid;margin:0 0 clamp(34px,5vw,64px);opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s}
+.ph.in{opacity:1;transform:none}
+.fr{position:relative;overflow:hidden;background:var(--card);cursor:zoom-in}
+.fr img{display:block;width:100%;height:auto;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.fr:hover img{transform:scale(1.03)}
+.fr::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 0 var(--acc);transition:box-shadow .4s}
+.ph.on .fr::after{box-shadow:inset 0 0 0 3px var(--acc)}
+.cap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;gap:12px}
+.no{font:300 italic 30px/1 "Cormorant Garamond",serif}
+.no small{font:400 12px "Barlow Condensed",sans-serif;letter-spacing:.22em;color:var(--mute);margin-left:12px;font-style:normal}
+.heart{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:none;display:grid;place-items:center;font-size:19px;color:var(--mute);transition:.3s}
+.heart[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.empty{text-align:center;color:var(--mute);font-style:italic;font-size:22px;padding:40px 0;column-span:all}
+</style>
+<div class="tabs cr" role="group" aria-label="View">
+  <button id="fAll" aria-pressed="true">All · 40</button>
+  <button id="fSel" aria-pressed="false">My selection · <span id="fCount">0</span></button>
+</div>
+<main class="grid" id="grid"></main>
+
+<style>
+footer{text-align:center;padding:0 20px 200px;color:var(--mute)}
+footer .logo{color:var(--ink);font-size:26px;margin-bottom:14px}
+</style>
+<footer>
+  <div class="logo">viscap</div>
+  <div class="cr">Art direction · Photography</div>
+  <p style="margin:18px 0 0;font-size:16px">contact@viscap.fr · +33 6 59 08 53 55</p>
+</footer>
+
+<style>
+.dock{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:5;width:min(760px,calc(100% - 24px));background:rgba(250,248,244,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 24px;display:flex;align-items:center;gap:12px;box-shadow:0 18px 50px rgba(40,32,20,.14)}
+.dock .t{flex:1;line-height:1.2}
+.dock .t b{font:300 26px "Cormorant Garamond",serif;margin-right:8px;vertical-align:-2px}
+.dock .ids{display:block;color:var(--mute);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--ink);background:none;color:var(--ink);text-decoration:none;font:400 13px "Barlow Condensed",sans-serif;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#faf8f4}
+.btn[aria-disabled=true]{opacity:.35;pointer-events:none}
+@media(max-width:600px){.dock{border-radius:22px;flex-wrap:wrap;padding:12px}.dock .t{flex-basis:100%;padding-left:6px}.dock .btn{flex:1}}
+</style>
+<div class="dock">
+  <div class="t"><b id="cnt">0</b><span class="cr" style="font-size:12px">selected</span><span class="ids" id="ids">No photos yet</span></div>
+  <button class="btn" id="copy">Copy</button>
+  <a class="btn p" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Send</a>
+</div>
+
+<style>
+.lb{position:fixed;inset:0;z-index:10;background:#faf8f4;display:none;flex-direction:column}
+.lb.open{display:flex;animation:f .5s both}
+.lb .top{display:flex;align-items:center;justify-content:space-between;padding:calc(12px + env(safe-area-inset-top)) 18px 10px;color:var(--ink)}
+.lb .x{background:none;border:1px solid var(--line);border-radius:50%;width:46px;height:46px;font-size:22px;color:var(--ink)}
+.rail{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:4px clamp(8px,5vw,80px)}
+.slide img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 24px 60px rgba(40,32,20,.18)}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(250,248,244,.8);border:1px solid var(--line);color:var(--ink);width:52px;height:52px;border-radius:50%;font-size:22px}
+.lb .prev{left:16px}.lb .next{right:16px}
+.lb .bot{display:flex;justify-content:center;align-items:center;gap:16px;padding:12px 14px calc(18px + env(safe-area-inset-bottom))}
+@media(max-width:700px){.lb .nav{display:none}}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Full-size photo">
+  <div class="top"><span class="no" id="lbNum"></span><button class="x" id="lbX" aria-label="Close">×</button></div>
+  <div class="rail" id="rail"></div>
+  <button class="nav prev" id="lbP" aria-label="Previous photo">‹</button>
+  <button class="nav next" id="lbN" aria-label="Next photo">›</button>
+  <div class="bot"><button class="btn" id="lbFav" aria-pressed="false">♡ Add to my selection</button></div>
+</div>
+
+<script>
+{
+const files=["DSC00695","DSC00697","DSC00706","DSC00708","DSC00709","DSC00710","DSC00711","DSC00712","DSC00713","DSC00714","DSC00715","DSC00716","DSC00717","DSC00718","DSC00727","DSC00728","DSC00730","DSC00731","DSC00732","DSC00733","DSC00734","DSC00735","DSC00736","DSC00737","DSC00738","DSC00739","DSC00740","DSC00741","DSC00742","DSC00743","DSC00744","DSC00745","DSC00747","DSC00749","DSC00751","DSC00752","DSC00753","DSC00754","DSC00756","DSC00757"];
+const P=files.map((f,i)=>({n:i,id:String(i+1).padStart(2,'0'),f}));
+const KEY='viscap-selection-famille-2026';
+let sel=new Set();
+try{sel=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+const $=id=>document.getElementById(id);
+let onlySel=false,cur=0;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...sel]))}catch(e){}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+
+function grid(){
+  const list=onlySel?P.filter(p=>sel.has(p.id)):P;
+  $('grid').innerHTML=list.length?list.map(p=>`<figure class="ph${sel.has(p.id)?' on':''}" data-id="${p.id}" style="margin-left:0;margin-right:0">
+    <div class="fr" data-open="${p.n}"><img src="t${p.id}.jpg" alt="Photo no. ${p.id}" loading="lazy"></div>
+    <figcaption class="cap"><span class="no">No. ${p.id}<small>${p.f}</small></span>
+    <button class="heart" data-fav="${p.id}" aria-pressed="${sel.has(p.id)}" aria-label="Select photo ${p.id}">${sel.has(p.id)?'♥':'♡'}</button></figcaption></figure>`).join('')
+    :'<p class="empty">No photos chosen yet.</p>';
+  document.querySelectorAll('.ph').forEach(el=>io.observe(el));
+}
+function dock(){
+  const ids=P.filter(p=>sel.has(p.id));
+  $('cnt').textContent=ids.length;$('fCount').textContent=ids.length;
+  $('ids').textContent=ids.length?'No. '+ids.map(p=>p.id).join(' · '):'No photos yet';
+  const msg='Hello Ayoub, here is my selection ('+ids.length+' photos): '+ids.map(p=>'No.'+p.id+' ('+p.f+')').join(', ');
+  const wa=$('wa');wa.href='https://wa.me/33659085355?text='+encodeURIComponent(msg);wa.setAttribute('aria-disabled',ids.length?'false':'true');
+  return msg;
+}
+function toggle(id){sel.has(id)?sel.delete(id):sel.add(id);save();
+  const fig=document.querySelector(`.ph[data-id="${id}"]`);
+  if(fig&&!onlySel){fig.classList.toggle('on',sel.has(id));const b=fig.querySelector('.heart');b.setAttribute('aria-pressed',sel.has(id));b.textContent=sel.has(id)?'♥':'♡'}else grid();
+  dock();lbSync()}
+
+$('grid').addEventListener('click',e=>{
+  const f=e.target.closest('[data-fav]');if(f)return toggle(f.dataset.fav);
+  const o=e.target.closest('[data-open]');if(o)openLb(+o.dataset.open);
+});
+$('fAll').onclick=()=>{onlySel=false;$('fAll').setAttribute('aria-pressed','true');$('fSel').setAttribute('aria-pressed','false');grid()};
+$('fSel').onclick=()=>{onlySel=true;$('fSel').setAttribute('aria-pressed','true');$('fAll').setAttribute('aria-pressed','false');grid()};
+$('copy').onclick=async()=>{const m=dock();try{await navigator.clipboard.writeText(m);$('copy').textContent='Copied ✓'}catch(e){$('copy').textContent='Unavailable'}setTimeout(()=>$('copy').textContent='Copy',2200)};
+
+const rail=$('rail');
+rail.innerHTML=P.map(p=>`<div class="slide"><img data-src="${p.id}.jpg" alt="Photo no. ${p.id}, full size"></div>`).join('');
+const slides=[...rail.children];
+function load(i){[i-1,i,i+1].forEach(k=>{const im=slides[k]?.querySelector('img');if(im&&!im.src)im.src=im.dataset.src})}
+function lbSync(){const p=P[cur];$('lbNum').innerHTML='No. '+p.id+'<small>'+p.f+'</small>';const b=$('lbFav');b.setAttribute('aria-pressed',sel.has(p.id));b.textContent=sel.has(p.id)?'♥ In my selection':'♡ Add to my selection';b.classList.toggle('p',sel.has(p.id))}
+function go(i,smooth){cur=Math.max(0,Math.min(P.length-1,i));load(cur);slides[cur].scrollIntoView({behavior:smooth?'smooth':'instant',inline:'center',block:'nearest'});lbSync()}
+function openLb(i){$('lb').classList.add('open');document.body.style.overflow='hidden';requestAnimationFrame(()=>go(i,false));$('lbX').focus()}
+function closeLb(){$('lb').classList.remove('open');document.body.style.overflow='';document.querySelector(`.ph[data-id="${P[cur].id}"]`)?.scrollIntoView({block:'center'})}
+$('lbX').onclick=closeLb;$('lbP').onclick=()=>go(cur-1,true);$('lbN').onclick=()=>go(cur+1,true);
+$('lbFav').onclick=()=>toggle(P[cur].id);
+let t;rail.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const i=Math.round(rail.scrollLeft/rail.clientWidth);if(i!==cur){cur=i;load(i);lbSync()}},80)});
+addEventListener('keydown',e=>{if(!$('lb').classList.contains('open'))return;if(e.key==='ArrowRight')go(cur+1,true);else if(e.key==='ArrowLeft')go(cur-1,true);else if(e.key==='Escape')closeLb();else if(e.key===' '){e.preventDefault();toggle(P[cur].id)}});
+
+addEventListener('claude:export',e=>e.detail.setRows('#grid',P.map(p=>({'Number':'No. '+p.id,'File':p.f,'Selected':sel.has(p.id)?'yes':'no'}))));
+dock();
+const H='038bb4f317668f6b3a13cabd6c23f9c082ddffc7108365420da49f324bbbfd40';
+async function hash(c){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('viscap|'+c));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function unlock(){$('gate').classList.add('off');$('heroImg').src='05.jpg';grid();try{sessionStorage.setItem('viscap-ok','1')}catch(e){}}
+let ok=false;try{ok=sessionStorage.getItem('viscap-ok')==='1'}catch(e){}
+if(ok)unlock();else $('gcode').focus();
+$('gf').addEventListener('submit',async e=>{e.preventDefault();const c=$('gcode').value.trim().toUpperCase();
+  if(await hash(c)===H)unlock();else{$('gerr').textContent='Incorrect code, please try again.';$('gcode').value=''}});
+}
+</script>
+</body>
+</html>
